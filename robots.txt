@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aydao.cn/sitemap.xml
